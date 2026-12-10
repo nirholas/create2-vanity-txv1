@@ -3,3 +3,9 @@ const fieldsSource=app.match(/function fields\(value\)\{.*?\n/)?.[0];assert.ok(f
 assert.deepEqual(fields('endpoint=https://example.org:8443/a?b=c\nnote: x=y'),{endpoint:'https://example.org:8443/a?b=c',note:'x=y'},'values that contain : or = must be kept whole');
 assert.deepEqual(fields('name: atlas\nno separator here'),{name:'atlas'});
 console.log('Field parser verified');
+const wrangler=readFileSync('wrangler.jsonc','utf8');
+assert.match(wrangler,/"name":\s*"create2-vanity-txv1"/,'the Worker name must be this repository name so npm run deploy cannot replace the separate create2-vanity Worker');
+assert.equal(JSON.parse(readFileSync('package.json','utf8')).name,'create2-vanity-txv1');
+const page=readFileSync('index.html','utf8');
+assert.ok(page.includes('href="https://github.com/nirholas/create2-vanity-txv1"'),'the footer GitHub link must point at this repository, not at create2-vanity');
+console.log('Deploy name and repository link verified');
