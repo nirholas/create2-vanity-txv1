@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "create2-vanity-txv1"
-abstract: "Generate deterministic EVM CREATE2 address searches and compare the artifact envelope with Solana transaction v1."
+abstract: "Static browser tool that turns key=value lines (chainId, creator, message) into a SHA-256 hashed JSON envelope with a hex dump of the text as calldata and a byte meter against Solana's 4,096-byte v1 limit. It computes no CREATE2 address and searches for no salt."
 repository-code: "https://github.com/nirholas/create2-vanity-txv1"
-url: "https://three.ws"
+url: "https://nirholas.github.io/create2-vanity-txv1/"
 authors:
   - name: three.ws
     website: "https://three.ws"

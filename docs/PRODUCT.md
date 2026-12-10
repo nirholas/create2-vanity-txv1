@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Model deterministic EVM CREATE2 addresses and salt search difficulty.
+Turn `key=value` lines (chainId, creator, message) into a hashed JSON envelope with an `evm` object and a hex dump of the input text as `calldata`, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not compute CREATE2 addresses or search for salts.
 
 ## User flow
 

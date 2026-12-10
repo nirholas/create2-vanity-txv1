@@ -1,6 +1,26 @@
 {
   "name": "create2-vanity-txv1",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key=value lines (chainId, creator, message) into a SHA-256 hashed JSON envelope with a hex dump of the text as calldata and a byte meter against Solana's 4,096-byte v1 limit. It computes no CREATE2 address and searches for no salt.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "evm",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/create2-vanity-txv1/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/create2-vanity-txv1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/create2-vanity-txv1/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
